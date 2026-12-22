@@ -1,0 +1,3 @@
+# Convenience entry point: runtime dependencies for the FastAPI backend.
+# For the analysis/evaluation/notebook stack, see requirements-analysis.txt.
+-r backend/requirements.txt

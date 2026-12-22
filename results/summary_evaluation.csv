@@ -1,0 +1,16 @@
+id,title,non_empty_fields,summary_words,field_words,rouge1_f1,rougel_f1,rouge1_precision,rouge1_recall
+1706.03762,Attention Is All You Need,5,82,"{'problem': 16, 'method': 17, 'dataset': 15, 'results': 22, 'limitations': 12}",0.1263,0.1053,0.0857,0.24
+1810.04805,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,5,87,"{'problem': 17, 'method': 24, 'dataset': 17, 'results': 17, 'limitations': 12}",0.0833,0.0625,0.0548,0.1739
+2005.11401,Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks,5,81,"{'problem': 16, 'method': 19, 'dataset': 12, 'results': 18, 'limitations': 16}",0.1942,0.0971,0.1449,0.2941
+2004.04906,Dense Passage Retrieval for Open-Domain Question Answering,5,83,"{'problem': 16, 'method': 20, 'dataset': 16, 'results': 14, 'limitations': 17}",0.1837,0.1429,0.1324,0.3
+2004.12832,ColBERT: Efficient and Effective Passage Search via Contextualized Late Interaction over BERT,5,77,"{'problem': 20, 'method': 21, 'dataset': 10, 'results': 14, 'limitations': 12}",0.1553,0.0971,0.1053,0.2963
+2212.10496,Precise Zero-Shot Dense Retrieval without Relevance Labels (HyDE),5,82,"{'problem': 18, 'method': 22, 'dataset': 11, 'results': 12, 'limitations': 19}",0.1748,0.1165,0.1286,0.2727
+1512.03385,Deep Residual Learning for Image Recognition,5,80,"{'problem': 20, 'method': 16, 'dataset': 15, 'results': 15, 'limitations': 14}",0.1348,0.0899,0.0984,0.2143
+2010.11929,An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale,5,77,"{'problem': 14, 'method': 19, 'dataset': 11, 'results': 16, 'limitations': 17}",0.1,0.06,0.0714,0.1667
+2103.00020,Learning Transferable Visual Models From Natural Language Supervision (CLIP),5,80,"{'problem': 18, 'method': 18, 'dataset': 16, 'results': 15, 'limitations': 13}",0.101,0.0606,0.0725,0.1667
+2106.09685,LoRA: Low-Rank Adaptation of Large Language Models,5,95,"{'problem': 18, 'method': 26, 'dataset': 13, 'results': 20, 'limitations': 18}",0.2075,0.1132,0.1447,0.3667
+2302.13971,LLaMA: Open and Efficient Foundation Language Models,5,79,"{'problem': 19, 'method': 12, 'dataset': 15, 'results': 17, 'limitations': 16}",0.1429,0.0816,0.1,0.25
+1802.03426,UMAP: Uniform Manifold Approximation and Projection for Dimension Reduction,5,77,"{'problem': 15, 'method': 19, 'dataset': 9, 'results': 15, 'limitations': 19}",0.1087,0.0652,0.0725,0.2174
+2203.11171,Self-Consistency Improves Chain of Thought Reasoning in Language Models,5,73,"{'problem': 17, 'method': 18, 'dataset': 10, 'results': 15, 'limitations': 13}",0.2588,0.1882,0.2037,0.3548
+2210.03629,ReAct: Synergizing Reasoning and Acting in Language Models,5,76,"{'problem': 15, 'method': 21, 'dataset': 11, 'results': 13, 'limitations': 16}",0.0421,0.0211,0.0308,0.0667
+2305.10601,Tree of Thoughts: Deliberate Problem Solving with Large Language Models,5,73,"{'problem': 13, 'method': 17, 'dataset': 11, 'results': 17, 'limitations': 15}",0.1304,0.0652,0.1034,0.1765

@@ -1,0 +1,6 @@
+model,accuracy,macro_f1,weighted_f1,cv_folds,fit_predict_seconds
+TF-IDF + Logistic Regression,0.7567,0.7591,0.7591,5,0.87
+TF-IDF + Linear SVM,0.77,0.771,0.771,5,0.68
+TF-IDF + Multinomial NB,0.7583,0.7575,0.7575,5,0.65
+Title-only TF-IDF + Logistic Regression,0.5967,0.5969,0.5969,5,0.24
+Hashing embeddings (512-d) + Logistic Regression,0.6167,0.6177,0.6177,5,0.08

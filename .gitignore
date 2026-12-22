@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.venv-*/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Node / Next.js
+node_modules/
+.next/
+next-env.d.ts
+*.tsbuildinfo
+
+# Secrets and local configuration (never commit real keys)
+.env
+.env.*
+!.env.example
+!**/.env.example
+
+# Local tooling / agent artifacts
+.auto/
+.agents/
+.codex/
+.impeccable/
+
+# Delivery archives
+*.zip

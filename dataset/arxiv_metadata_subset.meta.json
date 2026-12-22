@@ -1,0 +1,30 @@
+{
+  "source": "arXiv public Atom API (https://export.arxiv.org/api/query)",
+  "source_dataset": "Cornell University arXiv metadata (CC0), https://www.kaggle.com/datasets/Cornell-University/arxiv",
+  "collected_at_utc": "2026-12-22T18:53:11+00:00",
+  "query_categories": [
+    "cs.AI",
+    "cs.CL",
+    "cs.CV",
+    "cs.IR",
+    "cs.LG"
+  ],
+  "query_years": [
+    2019,
+    2021,
+    2023,
+    2025
+  ],
+  "per_category_year_target": 30,
+  "sampling": "Most recent primary-category papers per category-year window, sorted by submittedDate descending, filtered to primary_category == queried category.",
+  "records": 600,
+  "primary_category_counts": {
+    "cs.AI": 120,
+    "cs.CL": 120,
+    "cs.CV": 120,
+    "cs.IR": 120,
+    "cs.LG": 120
+  },
+  "csv": "arxiv_metadata_subset.csv",
+  "sha256": "083e0701f5cb2304120e54480a9f5d7b1e44d7507aa644cda32482b11f75c57b"
+}

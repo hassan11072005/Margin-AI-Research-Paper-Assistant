@@ -1,0 +1,17 @@
+# Secrets and local environment files (never copy into images)
+.env
+.env.*
+**/.env
+**/.env.*
+
+# Python / Node build artifacts
+**/__pycache__/
+**/*.pyc
+**/.venv/
+**/.venv-*/
+**/.pytest_cache/
+**/.ruff_cache/
+**/node_modules/
+**/.next/
+.git/
+*.zip

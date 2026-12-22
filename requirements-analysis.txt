@@ -1,0 +1,9 @@
+# Analysis, notebooks and evaluation (in addition to runtime dependencies in backend/requirements.txt)
+-r backend/requirements.txt
+pandas>=2.0
+numpy>=1.26
+matplotlib>=3.8
+nbformat>=5.9
+nbclient>=0.9
+ipykernel>=6.29
+nbconvert>=7.16        # optional: re-run notebooks from the command line (see README)

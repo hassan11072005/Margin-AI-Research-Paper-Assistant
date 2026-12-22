@@ -1,0 +1,26 @@
+# Render Blueprint for the FastAPI backend (repo root = this folder).
+# The Next.js frontend is deployed separately on Vercel with root directory `frontend`.
+# After deploying, set CORS_ORIGINS to the Vercel URL and set OPENROUTER_API_KEY in the Render dashboard.
+services:
+  - type: web
+    name: margin-api
+    runtime: python
+    plan: free
+    buildCommand: pip install -r backend/requirements.txt
+    startCommand: cd backend && uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.7
+      - key: ANSWERER
+        value: auto
+      - key: OPENROUTER_API_KEY
+        sync: false
+      - key: OPENROUTER_MODEL
+        value: google/gemma-4-31b-it:free
+      - key: OPENROUTER_FALLBACK_MODELS
+        value: z-ai/glm-5.3:free,google/gemma-4-26b-a4b-it:free,nvidia/nemotron-3-ultra-550b-a55b:free
+      - key: OPENROUTER_TIMEOUT
+        value: "45"
+      - key: CORS_ORIGINS
+        sync: false
